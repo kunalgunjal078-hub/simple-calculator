@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>This is algebra section</h1>
+    <p id="demo"></p>
+    <script>
+        document.getElementById("demo").innerHTML = "<h2>Hello</h2>";
+        let a=5;
+        let b=6;
+        let c=a+b;
+        console.log(c);
+        document.getElementById("demo").innerHTML = c;
+        </script>
+        <h1>This is car section</h1>
+        <p id="cars">.</p>
+        <script>
+        const cars = ["BMW", "swift", "nano", "Alto"]
+        let text ="";
+        for (let i = 0; i < cars.length; i++) {
+            text += cars[i] + "<br>";
+        }
+        document.getElementById("cars").innerHTML = text;
+        </script>
+        <h1> This is Number section </h1>
+        <p id="demo-num"></p>
+        <script>
+        let num="";
+        for (let i = 0; i <=5; i++) {
+            num +="The number is "+ i+ "<br>";}
+        document.getElementById("demo-num").innerHTML = num;
+        </script>
+        <h1>This is while section</h1>
+        <p id="demo-while"></p>
+        <script>
+            let texts="";
+            let i=0;
+            while (i<=10) {
+                texts += "The number is "+ i + "<br>";
+                i++;
+            }
+            document.getElementById("demo-while").innerHTML = texts;
+        </script>
+    </body>
+</html>
